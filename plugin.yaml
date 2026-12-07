@@ -1,0 +1,28 @@
+name: ohspotted
+version: 1.0.0
+description: "Company and hiring signals from public LinkedIn company pages and job posts for Hermes, through the OhSpotted API: follow the accounts you sell to or compete with, and read what changed on them each day (openings, closed jobs, team size, posts)."
+author: OhSpotted
+license: MIT
+requires_hermes: ">=0.21.6"
+provides_tools:
+  - ohspotted_follow_page
+  - ohspotted_list_pages
+  - ohspotted_page
+  - ohspotted_update_page
+  - ohspotted_unfollow_page
+  - ohspotted_page_signals
+  - ohspotted_signals
+  - ohspotted_mark_all_seen
+  - ohspotted_usage
+provides_hooks: []
+provides_middleware: []
+requires_env:
+  - name: OHSPOTTED_API_KEY
+    description: OhSpotted API key
+    url: https://www.ohspotted.com/app#api
+    secret: true
+config_schema:
+  api_key:
+    type: secret
+    env: OHSPOTTED_API_KEY
+    label: OhSpotted API key
